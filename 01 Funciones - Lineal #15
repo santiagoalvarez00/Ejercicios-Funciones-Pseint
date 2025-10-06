@@ -1,0 +1,28 @@
+
+Funcion ingTarifa <- pedirTarifa 
+	Definir ingTarifa Como Real
+	Escribir "Ingrese la tarifa por hora"
+	Leer ingTarifa
+FinFuncion
+
+Funcion ingTiempo <- pedirTiempo 
+	Definir ingTiempo Como Entero
+	Escribir "Ingrese el tiempo que laboró"
+	Leer ingTiempo
+FinFuncion
+
+Funcion ingOperacion <- pedirOperacion(tarifa, tiempo)
+	ingOperacion = tarifa * tiempo
+FinFuncion
+
+Funcion text(dato1)
+	Escribir "TOTAL: ",dato1
+FinFuncion
+
+Algoritmo sin_titulo
+	tarifa <- pedirTarifa
+	tiempo <- pedirTiempo
+	operacion <- pedirOperacion(tarifa, tiempo)
+	
+	text(operacion)
+FinAlgoritmo

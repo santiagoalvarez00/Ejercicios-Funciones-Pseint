@@ -1,0 +1,59 @@
+
+Funcion ingUnidades <- pedirUnidades
+	Definir ingUnidades Como Entero
+	Escribir "Ingrese las unidades del 1° producto"
+	Leer ingUnidades 
+FinFuncion
+
+Funcion ingUnidades2 <- pedirUnidades2
+	Definir ingUnidades2 Como Entero
+	Escribir "Ingrese las unidades del 2° producto"
+	Leer ingUnidades2 
+FinFuncion
+
+Funcion ingUnidades3 <- pedirUnidades3
+	Definir ingUnidades3 Como Entero
+	Escribir "Ingrese las unidades del 3° producto"
+	Leer ingUnidades3 
+FinFuncion
+
+Funcion ingPrecio <- pedirPrecio 
+	Definir ingPrecio Como Real
+	Escribir "Ingrese el precio del 1° producto"
+	Leer ingPrecio
+FinFuncion
+
+Funcion ingPrecio2 <- pedirPrecio2
+	Definir ingPrecio2 Como Real
+	Escribir "Ingrese el precio del 2° producto"
+	Leer ingPrecio2
+FinFuncion
+
+Funcion ingPrecio3 <- pedirPrecio3
+	Definir ingPrecio3 Como Real
+	Escribir "Ingrese el precio del 3° producto"
+	Leer ingPrecio3
+FinFuncion
+
+Funcion ingOperacion <- pedirOperacion(uni1, uni2, uni3, precio1, precio2, precio3)
+	ingOperacion = (uni1*precio1) + (uni2*precio2) + (uni3*precio3)
+FinFuncion
+
+Funcion text(dato1)
+	Escribir "TOTAL: ", dato1
+FinFuncion
+
+Algoritmo sin_titulo
+	uni1 <- pedirUnidades
+	precio1 <- pedirPrecio
+	
+	uni2 <- pedirUnidades2
+	precio2 <- pedirPrecio2
+	
+	uni3 <- pedirUnidades3
+	precio3 <- pedirPrecio3
+
+	operacion <- pedirOperacion(uni1, uni2, uni3, precio1, precio2, precio3)
+	
+	text(operacion)
+FinAlgoritmo

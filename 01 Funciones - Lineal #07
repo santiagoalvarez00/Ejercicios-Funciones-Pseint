@@ -1,0 +1,24 @@
+
+Funcion esNumero <- pedirNumero
+	Escribir "Ingrese la nota"
+	Leer esNumero
+FinFuncion
+
+Funcion esPromedio <- pedirPromedio
+	num1 <- pedirNumero
+	num2 <- pedirNumero
+	num3 <- pedirNumero
+	
+	suma = num1+num2+num3
+	esPromedio = suma/3
+FinFuncion
+
+Funcion text(dato1)
+	Escribir "El promedio de las 3 notas es: ",dato1
+FinFuncion
+
+Algoritmo sin_titulo
+	promedio <- pedirPromedio
+	
+	text(promedio)
+FinAlgoritmo

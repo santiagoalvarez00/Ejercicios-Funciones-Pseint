@@ -1,0 +1,23 @@
+
+Funcion esNum <- pedirNumero
+	Escribir "Ingrese un número"
+	Leer esNum
+FinFuncion
+
+Funcion esSuma <- pedirSuma
+	num1 <- pedirNumero
+	num2 <- pedirNumero
+	num3 <- pedirNumero
+	num4 <- pedirNumero
+	num5 <- pedirNumero
+	esSuma = num1+num2+num3+num4+num5
+FinFuncion
+
+Funcion text(dato1)
+	Escribir "La suma total es: " dato1
+FinFuncion
+
+Algoritmo sin_titulo
+	suma <- pedirSuma
+	Text(suma)
+FinAlgoritmo

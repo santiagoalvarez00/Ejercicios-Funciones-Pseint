@@ -1,0 +1,28 @@
+
+Funcion ingCosto <- pedirCosto
+	Definir ingCosto Como Real
+	Escribir "Ingrese el costo por página"
+	Leer ingCosto
+FinFuncion
+
+Funcion ingPaginas <- pedirPaginas
+	Definir ingPaginas Como Entero
+	Escribir "Ingrese el número de páginas"
+	Leer ingPaginas
+FinFuncion
+
+Funcion ingOperacion <- pedirOperacion(costo, paginas)
+	ingOperacion = costo * paginas
+FinFuncion
+
+Funcion text(dato1)
+	Escribir "TOTAL: ", dato1
+FinFuncion
+
+Algoritmo sin_titulo
+	costo <- pedirCosto
+	paginas <- pedirPaginas
+	operacion <- pedirOperacion(costo, paginas)
+	
+	text(operacion)
+FinAlgoritmo

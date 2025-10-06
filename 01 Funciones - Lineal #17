@@ -1,0 +1,27 @@
+
+Funcion ingCalorias <- pedirCalorias
+	Definir ingCalorias Como Entero
+	Escribir "Ingrese las calorias del día"
+	Leer ingCalorias
+FinFuncion
+
+Funcion ingBucle <- pedirBucle(caloria1)
+	caloria2 <- pedirCalorias
+	caloria3 <- pedirCalorias
+	caloria4 <- pedirCalorias
+	caloria5 <- pedirCalorias
+	caloria6 <- pedirCalorias
+	caloria7 <- pedirCalorias
+	
+	ingBucle = caloria1+caloria2+caloria3+caloria4+caloria5+caloria6+caloria7
+FinFuncion
+
+Funcion text(dato1)
+	Escribir "TOTAL DE LA SEMANA: ", dato1
+FinFuncion
+Algoritmo sin_titulo
+	caloria1 <- pedirCalorias
+	bucle <- pedirBucle(caloria1)
+	
+	text(bucle)
+FinAlgoritmo

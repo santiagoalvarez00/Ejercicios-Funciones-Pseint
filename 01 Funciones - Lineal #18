@@ -1,0 +1,28 @@
+
+Funcion ingVelocidad1 <- pedirVelocidad1
+	Definir ingVelocidad1 como real
+	Escribir "Ingrese la velocidad del 1° vehículo"
+	Leer ingVelocidad1
+FinFuncion
+
+Funcion ingVelocidad2 <- pedirVelocidad2
+	Definir ingVelocidad2 Como Real
+	Escribir "Ingrese la velocidad del 2° vehículo"
+	Leer ingVelocidad2
+FinFuncion
+
+Funcion ingOperacion <- pedirOperacion(velocidad1, velocidad2)
+	ingOperacion = (velocidad1 + velocidad2) / 2
+FinFuncion
+
+Funcion text(dato1)
+	Escribir "PROMEDIO: ", dato1
+FinFuncion
+
+Algoritmo sin_titulo
+	velocidad1 <- pedirVelocidad1
+	velocidad2 <- pedirVelocidad2
+	operacion <- pedirOperacion(velocidad1, velocidad2)
+	
+	text(operacion)
+FinAlgoritmo

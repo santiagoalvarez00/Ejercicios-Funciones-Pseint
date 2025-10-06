@@ -1,0 +1,34 @@
+
+Funcion ingDescuento <- pedirDescuento
+	Definir ingDescuento Como Entero
+	Escribir "Ingresar descuento"
+	Leer ingDescuento
+FinFuncion
+
+Funcion ingCompra <- pedirCompra
+	Definir ingCompra Como Real
+	Escribir "Ingrese el valor de la compra"
+	Leer ingCompra
+FinFuncion
+
+Funcion calDescuento <- pedirCalDescuento(descuento, compra)
+	calDescuento = (descuento/100) * compra
+FinFuncion
+
+Funcion calTotal <- pedirTotal(compra, cal_descuento)
+	calTotal = compra - cal_descuento
+FinFuncion
+
+Funcion text(dato1, dato2)
+	Escribir "DESCUENTO: ", dato1, "%"
+	Escribir "TOTAL: ", dato2
+FinFuncion
+
+Algoritmo sin_titulo
+	descuento <- pedirDescuento
+	compra <- pedirCompra
+	cal_descuento <- pedirCalDescuento(descuento, compra)
+	total <- pedirTotal(compra, cal_descuento)
+	
+	text(descuento, total)
+FinAlgoritmo

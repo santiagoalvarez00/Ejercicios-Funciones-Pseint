@@ -1,0 +1,29 @@
+
+Funcion ingPeso <- pedirPeso
+	Definir ingPeso Como Real
+	Escribir "Ingrese peso"
+	Leer ingPeso
+FinFuncion
+
+Funcion ingAltura <- pedirAltura
+	Definir ingAltura como real
+	Escribir "Ingrese altura"
+	Leer ingAltura
+FinFuncion
+
+Funcion ingIMC <- pedirIMC(peso, altura)
+	ingIMC = (peso)/(altura*altura)
+FinFuncion
+
+Funcion text(dato1)
+	Escribir "IMC: ",dato1
+FinFuncion
+
+Algoritmo sin_titulo
+	
+	peso <- pedirPeso
+	altura <- pedirAltura
+	IMC <- pedirIMC(peso, altura)
+	
+	text(IMC)
+FinAlgoritmo

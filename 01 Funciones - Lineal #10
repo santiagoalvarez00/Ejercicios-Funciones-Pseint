@@ -1,0 +1,32 @@
+
+Funcion ingBase <- pedirBase
+	Definir ingBase Como Real
+	Escribir "Ingrese el valor de la base"
+	Leer ingBase
+FinFuncion
+
+Funcion ingAltura <- pedirAltura
+	Definir ingAltura Como Real
+	Escribir "Ingrese el valor de la altura"
+	Leer ingAltura
+FinFuncion
+
+Funcion calOperacion <- pedirOperacion(base, altura)
+	calOperacion = base * altura
+FinFuncion
+
+Funcion text(dato1, dato2, dato3)
+	Escribir "ÁREA DEL RECTANGULO"
+	Escribir "BASE: ", dato1
+	Escribir "ALTURA: ", dato2 
+	Escribir "ÁREA: ", dato39
+FinFuncion
+
+Algoritmo sin_titulo
+	base <- pedirBase
+	altura <- pedirAltura
+	operacion <- pedirOperacion(base, altura)
+	
+	text(base, altura, operacion)
+
+FinAlgoritmo

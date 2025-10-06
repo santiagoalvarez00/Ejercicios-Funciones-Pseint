@@ -1,0 +1,22 @@
+
+Funcion esNombre <- pedirNombre
+	Escribir "Ingrese su nombre"
+	Leer esNombre
+FinFuncion
+
+Funcion esLetra <- pedirLetra
+	Escribir "Ingresa una letra del abecedario"
+	Leer esLetra
+FinFuncion
+
+Funcion text(dato1, dato2)
+	Escribir "El usuario ", dato1, " seleccionó la letra: ", dato2
+FinFuncion
+
+Algoritmo sin_titulo	
+	nombre <- pedirNombre
+	letra <- pedirLetra
+	
+	text(nombre, letra)
+FinAlgoritmo
+

@@ -1,0 +1,42 @@
+
+Funcion ingPrecio <- pedirPrecio
+	Definir ingPrecio como real
+	Escribir "Ingrese el precio del producto"
+	Leer ingPrecio
+FinFuncion
+
+Funcion ingCantidad <- pedirCantidad
+	Definir ingCantidad Como Entero
+	Escribir "Ingrese la cantidad del producto"
+	Leer ingCantidad
+FinFuncion
+
+Funcion calProducto <- calcularProducto(precio, cantidad)
+	calProducto = precio * cantidad
+FinFuncion
+
+Funcion calIva <- calcularIva(producto)
+	calIva = producto * 0.19
+FinFuncion
+
+Funcion calTotal <- calcularTotal(producto, iva)
+	calTotal = iva + producto
+FinFuncion
+
+Funcion text(dato1, dato2, dato3, dato4, dato5)
+	Escribir "PRECIO: ", dato1
+	Escribir "CANTIDAD: ", dato2
+	Escribir "IVA: ", dato4
+	Escribir "TOTAL (SIN IVA): ", dato3
+	Escribir "TOTAL: ", dato5
+FinFuncion
+
+Algoritmo sin_titulo
+	precio <- pedirPrecio
+	cantidad <- pedirCantidad
+	producto <- calcularProducto(precio, cantidad)
+	iva <- calcularIva(producto)
+	total <- calcularTotal(producto, iva)
+	
+	Text(precio, cantidad, producto, iva, total)
+FinAlgoritmo

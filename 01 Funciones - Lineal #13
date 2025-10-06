@@ -1,0 +1,30 @@
+
+Funcion ingIngresos <- pedirIngresos
+	Definir ingIngresos como real
+	Escribir "¿Cuáles fueron los ingresos?"
+	Leer ingIngresos
+FinFuncion
+
+Funcion ingGastos <- pedirGastos
+	Definir ingGastos Como Real
+	Escribir "¿Cuáles fueron los gastos?"
+	Leer ingGastos 
+FinFuncion
+
+Funcion ingOperacion <- pedirOperacion(ingresos, gastos)
+	ingOperacion = ingresos - gastos
+FinFuncion
+
+Funcion text(dato1)
+	Escribir "GANANCIA NETA: ",dato1
+FinFuncion
+
+Algoritmo sin_titulo
+	
+	ingresos <- pedirIngresos
+	gastos <- pedirGastos
+	operacion <- pedirOperacion(ingresos, gastos)
+	
+	text(operacion)
+	
+FinAlgoritmo

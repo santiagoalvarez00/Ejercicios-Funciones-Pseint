@@ -1,0 +1,28 @@
+
+Funcion ingNumero <- pedirNumero
+	Definir ingNumero Como Real
+	Escribir "Ingrese total del día"
+	Leer ingNumero
+FinFuncion
+
+Funcion ingBucle <- pedirBucle(num)
+	tot1 <- pedirNumero
+	tot2 <- pedirNumero
+	tot3 <- pedirNumero
+	tot4 <- pedirNumero
+	tot5 <- pedirNumero
+	tot6 <- pedirNumero
+	ingBucle = num+tot1+tot2+tot3+tot4+tot5+tot6
+FinFuncion
+
+Funcion text(dato1)
+	Escribir "TOTAL DE LA SEMANA"
+	Escribir "TOTAL: ", dato1
+FinFuncion
+
+Algoritmo sin_titulo
+	num <- pedirNumero
+	total <- pedirBucle(num)
+	
+	text(total)
+FinAlgoritmo

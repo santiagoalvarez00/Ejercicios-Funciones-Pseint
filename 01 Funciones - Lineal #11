@@ -1,0 +1,24 @@
+
+Funcion ingCelsius <- pedirCelsius
+	Definir ingCelsius Como Real
+	Escribir "Ingrese la temperatura en grados Celsius"
+	Leer ingCelsius
+FinFuncion
+
+Funcion calOperacion <- pedirOperacion(celsius)
+	calOperacion = ((9/5)*celsius) + 32
+FinFuncion
+
+Funcion text(dato1, dato2)
+	Escribir "CONVERTIR GRADOS CELSIUS A GRADOS FAHRENHEIT"
+	Escribir "CELSIUS: ",dato1
+	Escribir "FAHRENHEIT: ", dato2
+FinFuncion
+
+Algoritmo sin_titulo
+	celsius <- pedirCelsius
+	operacion <- pedirOperacion(celsius)
+	
+	text(celsius, operacion)
+	
+FinAlgoritmo

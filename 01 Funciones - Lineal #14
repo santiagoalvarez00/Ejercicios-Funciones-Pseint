@@ -1,0 +1,48 @@
+
+Funcion ingEdad <- pedirEdad
+	Definir ingEdad como entero
+	Escribir "Ingrese el año en el que nació"
+	Leer ingEdad
+FinFuncion
+
+Funcion ingEdad2 <- pedirEdad2
+	Definir ingEdad como entero
+	Escribir "Ingrese el año en el que nació"
+	Leer ingEdad2
+FinFuncion
+
+Funcion ingEdad3 <- pedirEdad3
+	Definir ingEdad como entero
+	Escribir "Ingrese el año en el que nació"
+	Leer ingEdad3
+FinFuncion
+
+Funcion ingOperacion1 <- pedirOperacion1(edad1)
+	ingOperacion1 = 2025 - edad1
+FinFuncion
+
+Funcion ingOperacion2 <- pedirOperacion2(edad2) 
+	ingOperacion2 = 2025 - edad2
+FinFuncion
+
+Funcion ingOperacion3 <- pedirOperacion3(edad3)
+	ingOperacion3 = 2025 - edad3
+FinFuncion
+
+Funcion text(dato1, dato2, dato3)
+	Escribir "EDAD 1: ", dato1
+	Escribir "EDAD 2: ", dato2
+	Escribir "EDAD 3: ", dato3
+FinFuncion
+
+Algoritmo sin_titulo
+	
+	edad1 <- pedirEdad
+	edad2 <- pedirEdad2
+	edad3 <- pedirEdad3
+	operacion1 <- pedirOperacion1(edad1)
+	operacion2 <- pedirOperacion2(edad2)
+	operacion3 <- pedirOperacion3(edad3)
+	
+	text(operacion1, operacion2, operacion3)
+FinAlgoritmo
